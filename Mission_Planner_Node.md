@@ -1,6 +1,3 @@
-MissionPlanner
-==============
-
 Introduction
 ------------
 The mission_planner node is repsonsible for the following tasks:

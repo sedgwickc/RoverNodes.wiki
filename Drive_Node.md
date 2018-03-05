@@ -1,6 +1,3 @@
-Drive Node
-==========
-
 Brief
 -----
  - purpose: control rover movement
