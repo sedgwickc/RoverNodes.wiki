@@ -1,0 +1,1 @@
+Due to the use of roboticscape libraries, the nodes will have to be started by the super user. 
